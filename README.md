@@ -135,7 +135,7 @@ I like problems that don't stop at the screen — a school's paperwork, a hackat
 I'm always up for a good problem — a hackathon team, an open-source issue, or an idea that needs a first version by Friday.
 
 <p align="center">
-  <a href="https://arunishrajput.com"><img src="https://img.shields.io/badge/arunishrajput.com-0B1120?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Website" /></a>
+  <a href="https://arunishrajput.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/arunishrajput"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:arunishrajput7@gmail.com"><img src="https://img.shields.io/badge/Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
